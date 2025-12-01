@@ -1,0 +1,1865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="images/PythonLogo.png">
+<title>CodeLearning</title>
+
+<link rel="stylesheet" href="Style.css">
+
+<link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.css" rel="stylesheet" />
+
+</head>
+<body>
+
+<header id="top-header-white">
+  <div class="left">
+    <img class="Py-Logo" src="/images/PythonLogo.png" alt="Python">
+  </div>
+  <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </button>
+  <div class="right">
+    <a class="header-btn" href="https://www.python.org" target="_blank" rel="noopener noreferrer">Python Docs</a>
+    <a class="header-btn" href="https://www.python.org" target="_blank" rel="noopener noreferrer">Portfolio</a>
+  </div>
+</header>
+
+<nav id="top-header-dark" role="navigation">
+  <div class="nav-links">
+    <a href="#intro">HTML</a>
+    <a href="#beginners-list">CSS</a>
+    <a href="#algorithms-list">JAVASCRIPT</a>
+    <a href="#projects-list">PYTHON</a>
+    <a href="#pre-code">CYBERSECURITY</a>
+  </div>
+</nav>
+
+<!-- SIDEBAR -->
+<div id="sidebar">
+
+  <div class="sidebar-search">
+    <i data-lucide="search"></i>
+    <input type="text" id="searchInput" placeholder="Search topics...">
+  </div>
+
+  <h2>Python Course</h2>
+
+  <div class="topic">Python Basics</div>
+      <div class="subtopics">
+        <div data-section="intro">Introduction</div>
+        <div data-section="syntax">Syntax</div>
+        <div data-section="variables">Variables</div>
+      </div>
+
+      <div class="topic">Data Types</div>
+      <div class="subtopics">
+        <div data-section="numbers">Numbers</div>
+        <div data-section="strings">Strings</div>
+        <div data-section="lists">Lists</div>
+      </div>
+
+      <div class="topic">Control Flow</div>
+      <div class="subtopics">
+        <div data-section="if">If Statements</div>
+        <div data-section="loops">Loops</div>
+      </div>
+
+      <div class="topic">Functions & Modules</div>
+      <div class="subtopics">
+        <div data-section="functions">Functions</div>
+        <div data-section="modules">Modules</div>
+      </div>
+
+      <div class="topic">OOP</div>
+      <div class="subtopics">
+        <div data-section="classes">Classes & Objects</div>
+        <div data-section="inheritance">Inheritance</div>
+      </div>
+
+      <div class="topic">APIs & Integration</div>
+      <div class="subtopics">
+        <div data-section="api-intro">API Basics</div>
+        <div data-section="stripe-api">Stripe API</div>
+        <div data-section="ollama-apis">Ollama APIs</div>
+      </div>
+
+      <!-- Expanded new course sections -->
+      <div class="topic">Beginner Exercises (100)</div>
+      <div class="subtopics">
+        <div data-section="beginners-list">Exercise Index</div>
+        <div data-section="pre-code">Pre-coded Examples</div>
+      </div>
+
+      <div class="topic">Algorithms (50)</div>
+      <div class="subtopics">
+        <div data-section="algorithms-list">Challenge Index</div>
+      </div>
+
+      <div class="topic">Intermediate Projects (20)</div>
+      <div class="subtopics">
+        <div data-section="projects-list">Project Index</div>
+      </div>
+
+      <div class="topic">Real Apps (10)</div>
+      <div class="subtopics">
+        <div data-section="apps-list">Real App Index</div>
+      </div>
+
+      <div class="topic">OOP Course</div>
+      <div class="subtopics">
+        <div data-section="oop-list">OOP Topics</div>
+      </div>
+
+      <div class="topic">Tkinter GUI</div>
+      <div class="subtopics">
+        <div data-section="tkinter-list">GUI Topics</div>
+      </div>
+
+      <div class="topic">FastAPI / Flask</div>
+      <div class="subtopics">
+        <div data-section="fastapi-list">FastAPI Examples</div>
+        <div data-section="flask-list">Flask Examples</div>
+      </div>
+
+      <div class="topic">Automation Scripts</div>
+      <div class="subtopics">
+        <div data-section="automation-list">Automation Index</div>
+      </div>
+
+    </div>
+
+    <main id="content" role="main">
+      <h1>Welcome to the Modern Python Course — FULL</h1>
+      <p class="muted">A single-file, massive reference with lessons, lists, and plenty of copyable code examples. Use the sidebar to jump to sections.</p>
+
+      <!-- Original basic sections (kept, slightly trimmed) -->
+      <div id="intro" class="section">
+        <h2>Introduction</h2>
+        <p>Python is one of the most popular programming languages. It's easy to learn, powerful and used everywhere — web, AI, automation, data and more.</p>
+        
+        <h3>Why Learn Python?</h3>
+        <ul>
+          <li><strong>Easy to learn:</strong> Clean, readable syntax that closely resembles natural English</li>
+          <li><strong>Versatile:</strong> Used for web development, data science, AI/ML, automation, and more</li>
+          <li><strong>Large community:</strong> Extensive libraries and active community support</li>
+          <li><strong>High demand:</strong> One of the most sought-after languages in tech industry</li>
+          <li><strong>Open source:</strong> Free and open-source with continuous development</li>
+        </ul>
+
+        <h3>Key Applications</h3>
+        <ul>
+          <li>Web Development (Django, Flask, FastAPI)</li>
+          <li>Data Science & Analysis (Pandas, NumPy, Matplotlib)</li>
+          <li>Artificial Intelligence & Machine Learning (TensorFlow, PyTorch, Scikit-learn)</li>
+          <li>Automation & Scripting</li>
+          <li>Scientific Computing</li>
+          <li>Desktop Applications (Tkinter, PyQt)</li>
+        </ul>
+        
+        <h4>Example</h4>
+        <pre><code class="language-python">print("Hello, Python!")
+
+# Python makes it easy to get started
+name = "Learner"
+print(f"Welcome to Python, {name}!")</code></pre>
+        
+        <h3>Watch & Learn</h3>
+        <iframe class="video-container" width="560" height="315" 
+            src="https://www.youtube.com/embed/xkZMUX_oQX4?si=PPCfUpaxEoT609a2" 
+            title="Python Introduction" allow="autoplay; encrypted-media" 
+            allowfullscreen>
+        </iframe>
+      </div>
+
+      <div id="syntax" class="section">
+        <h2>Basic Syntax</h2>
+        <p>Python uses indentation to define code blocks, which makes it highly readable and enforces good coding style.</p>
+        
+        <h3>Key Points</h3>
+        <ul>
+          <li><strong>Indentation matters:</strong> Use spaces or tabs to define code blocks (usually 4 spaces)</li>
+          <li><strong>Case sensitive:</strong> <code>name</code> and <code>Name</code> are different variables</li>
+          <li><strong>Comments:</strong> Use <code>#</code> for single-line comments</li>
+          <li><strong>Line continuation:</strong> Use backslash <code>\</code> to continue lines</li>
+        </ul>
+        
+        <h3>Code Example</h3>
+        <pre><code class="language-python"># This is a comment
+if True:
+    # Indented block
+    print("Indented block")
+    
+# Another example
+x = 10  # Variable assignment
+if x > 5:
+    print("x is greater than 5")</code></pre>
+      </div>
+
+      <div id="variables" class="section">
+        <h2>Variables & Data Storage</h2>
+        <p>Variables are containers for storing data values. Python is dynamically typed, so you don't need to declare types explicitly.</p>
+        
+        <h3>Naming Rules</h3>
+        <ul>
+          <li>Must start with a letter or underscore (_)</li>
+          <li>Can contain alphanumeric characters and underscores</li>
+          <li>Are case-sensitive</li>
+          <li>Use snake_case for variable names (Python convention)</li>
+        </ul>
+        
+        <h3>Examples</h3>
+        <pre><code class="language-python">x = 10              # Integer
+y = "Hello"         # String
+z = 3.14            # Float
+is_active = True    # Boolean
+empty = None        # None type
+
+# Multiple assignment
+a, b, c = 1, 2, 3
+
+# Constants (by convention use UPPER_CASE)
+MAX_ATTEMPTS = 3</code></pre>
+      </div>
+
+      <div id="numbers" class="section">
+        <h2>Numbers & Arithmetic</h2>
+        <p>Python supports integers, floating-point numbers, and complex numbers. It handles large numbers seamlessly.</p>
+        
+        <h3>Number Types</h3>
+        <ul>
+          <li><strong>int:</strong> Whole numbers (can be arbitrarily large)</li>
+          <li><strong>float:</strong> Decimal numbers</li>
+          <li><strong>complex:</strong> Numbers with imaginary parts</li>
+        </ul>
+        
+        <h3>Arithmetic Operations</h3>
+        <pre><code class="language-python">pi = 3.14159
+n = 42
+z = 1 + 3j  # complex number
+
+# Basic operations
+print(10 + 5)      # 15 (addition)
+print(10 - 5)      # 5 (subtraction)
+print(10 * 5)      # 50 (multiplication)
+print(10 / 5)      # 2.0 (division)
+print(10 // 3)     # 3 (floor division)
+print(10 % 3)      # 1 (modulo)
+print(2 ** 8)      # 256 (exponentiation)</code></pre>
+      </div>
+
+      <div id="strings" class="section">
+        <h2>Strings & Text Manipulation</h2>
+        <p>Strings are sequences of characters. Python provides powerful string manipulation capabilities.</p>
+        
+        <h3>String Creation</h3>
+        <ul>
+          <li>Single quotes: <code>'Hello'</code></li>
+          <li>Double quotes: <code>"Hello"</code></li>
+          <li>Triple quotes for multi-line: <code>"""Hello\nWorld"""</code></li>
+        </ul>
+        
+        <h3>String Operations & Methods</h3>
+        <pre><code class="language-python">name = "Alice"
+text = "Python Programming"
+
+# String formatting
+print(f"Hello, {name}!")          # f-string
+print("Hello, {}!".format(name))  # format method
+
+# String methods
+print(text.lower())      # python programming
+print(text.upper())      # PYTHON PROGRAMMING
+print(text.replace("Python", "Java"))  # Java Programming
+print("Hello World".split())     # ['Hello', 'World']
+print(",".join(['a', 'b', 'c']))  # a,b,c
+
+# String indexing and slicing
+print(name[0])           # A (first character)
+print(name[-1])          # e (last character)
+print(name[0:3])         # Ali (slice)</code></pre>
+      </div>
+
+      <div id="lists" class="section">
+        <h2>Lists & Sequences</h2>
+        <p>Lists are ordered, mutable collections that can hold multiple data types. They're one of the most commonly used data structures.</p>
+        
+        <h3>List Operations</h3>
+        <pre><code class="language-python">fruits = ["apple", "banana", "cherry"]
+
+# Adding elements
+fruits.append("orange")          # Add to end
+fruits.insert(1, "mango")        # Insert at position
+fruits.extend(["grape", "kiwi"]) # Add multiple
+
+# Removing elements
+fruits.remove("banana")          # Remove by value
+fruits.pop()                      # Remove last element
+fruits.pop(0)                     # Remove by index
+fruits.clear()                    # Remove all elements
+
+# Accessing elements
+print(fruits[0])                  # First element
+print(fruits[-1])                 # Last element
+print(fruits[1:3])                # Slice: elements 1 to 2
+
+# List methods
+print(len(fruits))                # Length
+print("apple" in fruits)          # Check membership
+print(fruits.index("cherry"))     # Find index
+fruits.sort()                     # Sort in place
+fruits.reverse()                  # Reverse in place</code></pre>
+      </div>
+
+      <div id="if" class="section">
+        <h2>Conditional Statements</h2>
+        <p>Use if, elif, and else statements to execute different blocks of code based on conditions.</p>
+        
+        <h3>Comparison Operators</h3>
+        <ul>
+          <li><code>==</code> Equal to</li>
+          <li><code>!=</code> Not equal to</li>
+          <li><code>&gt;</code> Greater than</li>
+          <li><code>&lt;</code> Less than</li>
+          <li><code>&gt;=</code> Greater than or equal</li>
+          <li><code>&lt;=</code> Less than or equal</li>
+        </ul>
+        
+        <h3>If Statements</h3>
+        <pre><code class="language-python">x = 10
+
+# Basic if-else
+if x > 5:
+    print("x is greater than 5")
+else:
+    print("x is not greater than 5")
+
+# if-elif-else chain
+if x > 15:
+    print("x is greater than 15")
+elif x > 5:
+    print("x is between 6 and 15")
+elif x == 5:
+    print("x is exactly 5")
+else:
+    print("x is less than 5")
+
+# Logical operators
+age = 25
+if age >= 18 and age < 65:
+    print("Working age")
+    
+if x > 5 or x < -5:
+    print("x is outside -5 to 5 range")</code></pre>
+      </div>
+
+      <div id="loops" class="section">
+        <h2>Loops & Iteration</h2>
+        <p>Loops allow you to execute code blocks multiple times. Python supports for and while loops.</p>
+        
+        <h3>For Loops</h3>
+        <pre><code class="language-python"># Loop through range
+for i in range(5):
+    print(i)  # 0, 1, 2, 3, 4
+
+# Loop through list
+fruits = ["apple", "banana", "cherry"]
+for fruit in fruits:
+    print(fruit)
+
+# Loop with index
+for index, fruit in enumerate(fruits):
+    print(f"{index}: {fruit}")
+
+# Range with start, stop, step
+for i in range(1, 10, 2):
+    print(i)  # 1, 3, 5, 7, 9</code></pre>
+        
+        <h3>While Loops</h3>
+        <pre><code class="language-python">count = 0
+while count < 5:
+    print(count)
+    count += 1
+
+# Break and continue
+while True:
+    user_input = input("Enter 'quit' to exit: ")
+    if user_input == "quit":
+        break  # Exit loop
+    if user_input == "skip":
+        continue  # Skip to next iteration
+    print(f"You entered: {user_input}")</code></pre>
+      </div>
+
+      <div id="functions" class="section">
+        <h2>Functions & Code Reusability</h2>
+        <p>Functions are reusable blocks of code that perform specific tasks. They help organize code and reduce repetition.</p>
+        
+        <h3>Function Basics</h3>
+        <pre><code class="language-python"># Basic function
+def greet(name="friend"):
+    """This function greets someone."""
+    return f"Hello, {name}!"
+
+print(greet("Jeson"))    # Hello, Jeson!
+print(greet())           # Hello, friend!
+
+# Function with multiple parameters
+def add(a, b):
+    return a + b
+
+print(add(5, 3))  # 8
+
+# Function with multiple return values
+def get_min_max(numbers):
+    return min(numbers), max(numbers)
+
+smallest, largest = get_min_max([1, 5, 3, 9, 2])
+print(f"Min: {smallest}, Max: {largest}")
+
+# *args and **kwargs
+def print_items(*items):
+    for item in items:
+        print(item)
+
+def print_dict(**kwargs):
+    for key, value in kwargs.items():
+        print(f"{key}: {value}")
+
+print_items(1, 2, 3)
+print_dict(name="Alice", age=30)</code></pre>
+      </div>
+
+      <div id="modules" class="section">
+        <h2>Modules & Libraries</h2>
+        <p>Modules are files containing Python code. Libraries are collections of modules. Organize code using modules and use built-in and third-party libraries.</p>
+        
+        <h3>Importing Modules</h3>
+        <pre><code class="language-python"># Import entire module
+import math
+print(math.pi)       # 3.14159...
+print(math.sqrt(16)) # 4.0
+
+# Import specific items
+from math import sqrt, pi
+print(sqrt(25))      # 5.0
+
+# Import with alias
+import numpy as np
+array = np.array([1, 2, 3])
+
+# Commonly used modules
+import os            # Operating system operations
+import sys           # System-specific functions
+import random        # Random number generation
+import datetime      # Date and time
+import json          # JSON encoding/decoding
+
+# Third-party libraries (install with pip)
+# pip install requests
+import requests
+response = requests.get("https://api.github.com")
+
+# pip install pandas
+import pandas as pd
+df = pd.read_csv("data.csv")</code></pre>
+      </div>
+
+      <div id="classes" class="section">
+        <h2>Classes & Object-Oriented Programming</h2>
+        <p>Classes are blueprints for creating objects. They encapsulate data (attributes) and behavior (methods).</p>
+        
+        <h3>Basic Class Structure</h3>
+        <pre><code class="language-python">class Animal:
+    def __init__(self, name):
+        """Constructor - runs when object is created"""
+        self.name = name
+        self.age = 0
+
+    def speak(self):
+        """Instance method"""
+        print(f"{self.name} makes a sound")
+    
+    def birthday(self):
+        """Update age"""
+        self.age += 1
+        print(f"{self.name} is now {self.age} years old")
+
+# Create object
+dog = Animal("Rex")
+dog.speak()      # Rex makes a sound
+dog.birthday()   # Rex is now 1 years old
+
+# Class variables
+class Counter:
+    count = 0  # Shared among all instances
+    
+    def __init__(self):
+        Counter.count += 1
+    
+    @classmethod
+    def get_count(cls):
+        return cls.count</code></pre>
+      </div>
+
+      <div id="inheritance" class="section">
+        <h2>Inheritance & Polymorphism</h2>
+        <p>Inheritance allows you to create new classes based on existing ones, promoting code reuse and establishing hierarchies.</p>
+        
+        <h3>Inheritance Example</h3>
+        <pre><code class="language-python">class Animal:
+    def __init__(self, name):
+        self.name = name
+
+    def speak(self):
+        print(f"{self.name} makes a sound")
+
+class Dog(Animal):
+    """Dog inherits from Animal"""
+    def speak(self):
+        """Override parent method"""
+        print(f"{self.name} barks")
+    
+    def fetch(self, item):
+        """New method specific to Dog"""
+        print(f"{self.name} fetches {item}")
+
+class Cat(Animal):
+    def speak(self):
+        print(f"{self.name} meows")
+
+# Create objects and use
+d = Dog("Buddy")
+d.speak()       # Buddy barks
+d.fetch("ball") # Buddy fetches ball
+
+c = Cat("Whiskers")
+c.speak()       # Whiskers meows
+
+# Check inheritance
+print(isinstance(d, Dog))    # True
+print(isinstance(d, Animal)) # True</code></pre>
+      </div>
+
+      <div id="api-intro" class="section">
+        <h2>API Basics & HTTP Requests</h2>
+        <p>APIs (Application Programming Interfaces) allow different applications to communicate. HTTP requests retrieve and send data over the internet.</p>
+        
+        <h3>Making HTTP Requests</h3>
+        <pre><code class="language-python"># pip install requests
+import requests
+import json
+
+# GET request - retrieve data
+r = requests.get("https://api.github.com")
+if r.status_code == 200:
+    print(r.json())  # Parse JSON response
+
+# GET with parameters
+params = {"q": "python", "sort": "stars"}
+r = requests.get("https://api.github.com/search/repositories", params=params)
+print(r.status_code)  # 200
+print(r.json())
+
+# POST request - send data
+payload = {"name": "John", "age": 30}
+r = requests.post("https://jsonplaceholder.typicode.com/users", json=payload)
+print(r.json())
+
+# Request headers
+headers = {"User-Agent": "MyApp/1.0"}
+r = requests.get("https://api.github.com", headers=headers)
+
+# Error handling
+try:
+    r = requests.get("https://api.example.com", timeout=5)
+    r.raise_for_status()  # Raise exception for bad status
+except requests.exceptions.RequestException as e:
+    print(f"Error: {e}")</code></pre>
+      </div>
+
+      <div id="stripe-api" class="section">
+        <h2>Stripe API - Payment Processing</h2>
+        <p>Stripe is a powerful payment platform that allows you to accept and manage online payments securely.</p>
+        
+        <h3>Key Features</h3>
+        <ul>
+          <li><strong>Payment Processing:</strong> Accept credit cards, debit cards, and digital wallets</li>
+          <li><strong>Customer Management:</strong> Create and manage customer profiles</li>
+          <li><strong>Subscriptions:</strong> Set up recurring billing and subscription models</li>
+          <li><strong>Payouts:</strong> Transfer funds to bank accounts</li>
+          <li><strong>Webhooks:</strong> Real-time event notifications</li>
+        </ul>
+        
+        <h3>Installation & Setup</h3>
+        <pre><code class="language-python"># pip install stripe
+import stripe
+
+# Set your API key (get from https://dashboard.stripe.com/apikeys)
+stripe.api_key = "EXAMPLE_SECRET_KEY"</code></pre>
+        
+        <h3>Common Operations</h3>
+        <pre><code class="language-python">import stripe
+
+# Create a customer
+customer = stripe.Customer.create(
+    email="user@example.com",
+    name="John Doe",
+    description="Premium subscriber"
+)
+print(f"Customer ID: {customer.id}")
+
+# Create a payment intent
+payment_intent = stripe.PaymentIntent.create(
+    amount=5000,          # Amount in cents ($50.00)
+    currency="usd",
+    customer=customer.id,
+    description="Monthly subscription"
+)
+
+# Create a charge (legacy method)
+charge = stripe.Charge.create(
+    amount=5000,
+    currency="usd",
+    source="tok_visa",  # Test token
+    customer=customer.id
+)
+
+# List all charges
+charges = stripe.Charge.list(limit=10)
+for charge in charges:
+    print(f"Amount: {charge.amount}, Status: {charge.status}")
+
+# Create a subscription
+product = stripe.Product.create(name="Premium Plan")
+price = stripe.Price.create(
+    unit_amount=9999,
+    currency="usd",
+    recurring={"interval": "month"},
+    product=product.id
+)
+subscription = stripe.Subscription.create(
+    customer=customer.id,
+    items=[{"price": price.id}]
+)
+
+# Retrieve customer
+customer = stripe.Customer.retrieve(customer.id)
+print(customer.email)</code></pre>
+        
+        <h3>Error Handling</h3>
+        <pre><code class="language-python">import stripe
+
+try:
+    charge = stripe.Charge.create(
+        amount=5000,
+        currency="usd",
+        source="tok_chargeDeclined"  # This will fail
+    )
+except stripe.error.CardError as e:
+    print(f"Card error: {e.user_message}")
+except stripe.error.RateLimitError:
+    print("Rate limit exceeded")
+except stripe.error.InvalidRequestError as e:
+    print(f"Invalid request: {e.message}")
+except stripe.error.AuthenticationError:
+    print("Authentication failed")
+except stripe.error.APIConnectionError:
+    print("Network error")
+except stripe.error.StripeError as e:
+    print(f"Stripe error: {e}")</code></pre>
+      </div>
+
+      <div id="ollama-apis" class="section">
+        <h2>Ollama APIs - Local AI Models</h2>
+        <p>Ollama allows you to run large language models locally without internet connectivity or API costs. Perfect for AI/ML experimentation.</p>
+        
+        <h3>What is Ollama?</h3>
+        <ul>
+          <li><strong>Local AI:</strong> Run LLMs on your machine offline</li>
+          <li><strong>No API costs:</strong> Free and open-source</li>
+          <li><strong>Multiple models:</strong> Llama, Mistral, Neural Chat, and more</li>
+          <li><strong>Easy setup:</strong> Simple installation and management</li>
+          <li><strong>REST API:</strong> Built-in HTTP server for integration</li>
+        </ul>
+        
+        <h3>Installation</h3>
+        <pre><code class="language-bash"># Download from https://ollama.ai
+# Install and start Ollama service
+
+# Pull a model
+ollama pull llama2
+ollama pull mistral
+ollama pull neural-chat
+
+# Run interactively
+ollama run llama2</code></pre>
+        
+        <h3>Using Ollama with Python</h3>
+        <pre><code class="language-python"># pip install ollama
+from ollama import Client
+
+# Initialize client (default: localhost:11434)
+client = Client(host='http://localhost:11434')
+
+# Simple chat
+response = client.chat(
+    model="llama2",
+    messages=[
+        {
+            "role": "user",
+            "content": "Explain Python to me in 2 sentences"
+        }
+    ]
+)
+print(response['message']['content'])
+
+# Streaming response
+stream = client.chat(
+    model="mistral",
+    messages=[{"role": "user", "content": "What is machine learning?"}],
+    stream=True
+)
+for chunk in stream:
+    print(chunk['message']['content'], end='', flush=True)</code></pre>
+        
+        <h3>Advanced Usage</h3>
+        <pre><code class="language-python">from ollama import Client
+
+client = Client()
+
+# Multi-turn conversation
+messages = [
+    {"role": "user", "content": "Hello, what's your name?"},
+]
+response = client.chat(model="neural-chat", messages=messages)
+assistant_response = response['message']['content']
+messages.append({"role": "assistant", "content": assistant_response})
+
+# Continue conversation
+messages.append({"role": "user", "content": "Tell me a joke"})
+response = client.chat(model="neural-chat", messages=messages)
+print(response['message']['content'])
+
+# Generate embeddings (for semantic search)
+embedding = client.embeddings(
+    model="llama2",
+    prompt="What is artificial intelligence?"
+)
+print(len(embedding['embedding']))  # Vector representation
+
+# Custom parameters
+response = client.generate(
+    model="llama2",
+    prompt="Python is",
+    temperature=0.7,
+    top_k=50,
+    top_p=0.95
+)
+print(response['response'])</code></pre>
+        
+        <h3>Available Models</h3>
+        <ul>
+          <li><strong>llama2:</strong> Large general-purpose model, good quality</li>
+          <li><strong>mistral:</strong> Fast and efficient, good for quick responses</li>
+          <li><strong>neural-chat:</strong> Optimized for chat interactions</li>
+          <li><strong>orca-mini:</strong> Small, fast, good for resource-limited systems</li>
+          <li><strong>dolphin-mixtral:</strong> High-quality model with extended context</li>
+        </ul>
+      </div>
+
+      <!-- BEGIN: Expanded full course content -->
+
+      <div id="beginners-list" class="section">
+        <h2>100 Beginner Exercises — Index</h2>
+        <p>This comprehensive collection of 100 beginner exercises covers all fundamental Python concepts. Each exercise reinforces key skills and builds your programming foundation.</p>
+        
+        <h3>Exercise Categories</h3>
+        <ul>
+          <li><strong>Basic I/O & Variables (1-5):</strong> Print statements, variable assignment, basic arithmetic</li>
+          <li><strong>String Operations (6-20):</strong> String manipulation, indexing, slicing, methods</li>
+          <li><strong>Loops & Control Flow (21-30):</strong> For/while loops, conditionals, pattern generation</li>
+          <li><strong>Lists & Data Structures (31-40):</strong> List operations, sorting, searching</li>
+          <li><strong>Dictionaries (41-50):</strong> Dictionary operations, key-value pairs, transformations</li>
+          <li><strong>Functions (51-60):</strong> Function definitions, parameters, return values</li>
+          <li><strong>File Operations (61-70):</strong> Reading, writing, parsing files</li>
+          <li><strong>Time & Random (71-80):</strong> Date/time operations, random generation</li>
+          <li><strong>Real-World Problems (81-100):</strong> Games, calculators, practical applications</li>
+        </ul>
+        
+        <h3>Exercises</h3>
+        <p class="muted">Short names — open Pre-coded Examples for many ready-to-run snippets.</p>
+        <ol>
+          <li>Print your name</li>
+          <li>Add two numbers</li>
+          <li>Swap two variables</li>
+          <li>Convert Celsius to Fahrenheit</li>
+          <li>Convert minutes to seconds</li>
+          <li>Area of a circle</li>
+          <li>Area of a triangle</li>
+          <li>Simple interest calculator</li>
+          <li>Compound interest</li>
+          <li>Check positive / negative / zero</li>
+          <li>Reverse a string</li>
+          <li>Count vowels</li>
+          <li>Replace spaces with dashes</li>
+          <li>Check palindrome</li>
+          <li>Count characters</li>
+          <li>Find substring</li>
+          <li>Capitalize first letter</li>
+          <li>Remove duplicate chars</li>
+          <li>Find longest word</li>
+          <li>Count lowercase and uppercase</li>
+          <li>Print numbers 1–100</li>
+          <li>Sum from 1–n</li>
+          <li>Print multiplication table</li>
+          <li>Print even numbers</li>
+          <li>Print odd numbers</li>
+          <li>Factorial using loop</li>
+          <li>Fibonacci using loop</li>
+          <li>Count digits in number</li>
+          <li>Sum digits</li>
+          <li>Print pattern star triangle</li>
+          <li>Sum of list</li>
+          <li>Max in list</li>
+          <li>Min in list</li>
+          <li>Remove duplicates from list</li>
+          <li>Sort list manually</li>
+          <li>Reverse list manually</li>
+          <li>Count evens in list</li>
+          <li>Count odds in list</li>
+          <li>Combine two lists</li>
+          <li>Find second-largest number</li>
+          <li>Word frequency counter (dict)</li>
+          <li>Merge dictionaries</li>
+          <li>Convert two lists to dict</li>
+          <li>Sort dict by key</li>
+          <li>Sort dict by value</li>
+          <li>Invert dict keys/values</li>
+          <li>Safe key removal in dict</li>
+          <li>Count occurrences in list</li>
+          <li>Create phonebook</li>
+          <li>Check key exists in dict</li>
+          <li>Square of number (function)</li>
+          <li>Return evens from list (function)</li>
+          <li>Find primes (function)</li>
+          <li>Sum of digits function</li>
+          <li>GCD function</li>
+          <li>LCM function</li>
+          <li>Function with default param</li>
+          <li>Function with *args</li>
+          <li>Function with **kwargs</li>
+          <li>Recursive factorial</li>
+          <li>Read file</li>
+          <li>Write file</li>
+          <li>Append to file</li>
+          <li>Count lines in file</li>
+          <li>Count words in file</li>
+          <li>Copy file contents</li>
+          <li>Create JSON file</li>
+          <li>Load JSON file</li>
+          <li>Search in file</li>
+          <li>Replace text in file</li>
+          <li>Random number generator</li>
+          <li>Dice roll simulator</li>
+          <li>Lottery number picker</li>
+          <li>Random password generator</li>
+          <li>Timestamp converter</li>
+          <li>Datetime difference</li>
+          <li>Day of week calculator</li>
+          <li>Age calculator</li>
+          <li>Countdown timer</li>
+          <li>Stopwatch</li>
+          <li>Simple calculator CLI</li>
+          <li>BMI calculator</li>
+          <li>Login system (simple)</li>
+          <li>ATM simulation</li>
+          <li>Rock-paper-scissors</li>
+          <li>Prime checker</li>
+          <li>Anagram checker</li>
+          <li>Caesar cipher</li>
+          <li>Guess the number</li>
+          <li>Basic todo list</li>
+          <li>Currency converter (API)</li>
+          <li>Unit converter</li>
+          <li>ASCII art generator</li>
+          <li>Morse code translator</li>
+          <li>Email formatter</li>
+          <li>Encrypt/decrypt string</li>
+          <li>File organizer</li>
+          <li>Hangman game</li>
+          <li>Temperature logger</li>
+          <li>Contacts manager</li>
+        </ol>
+        <p class="muted">Open <span class="tag">Pre-coded Examples</span> for many runnable code snippets.</p>
+      </div>
+
+      <div id="algorithms-list" class="section">
+        <h2>50 Algorithm Challenges — Index</h2>
+        <p>Master algorithm design and optimization with these 50 challenges. Essential for interviews, competitive programming, and becoming a strong programmer.</p>
+        
+        <h3>Challenge Categories</h3>
+        <ul>
+          <li><strong>Sorting Algorithms (1-10):</strong> Bubble sort, merge sort, quick sort, heap sort, and more</li>
+          <li><strong>Searching (6-8):</strong> Binary search, linear search, k-th element</li>
+          <li><strong>Math & Number Theory (11-18):</strong> GCD, LCM, primes, bases, exponentiation</li>
+          <li><strong>Matrix Operations (19-20):</strong> Addition, multiplication, transformations</li>
+          <li><strong>String Algorithms (21-30):</strong> Pattern matching, substring problems, compression</li>
+          <li><strong>Data Structures (31-39):</strong> Stacks, queues, linked lists, trees</li>
+          <li><strong>Graph Algorithms (35-40):</strong> DFS, BFS, shortest paths, topological sort</li>
+          <li><strong>Dynamic Programming (41-45):</strong> Knapsack, coin change, longest sequences</li>
+          <li><strong>Advanced Algorithms (46-50):</strong> Backtracking, interval problems, special challenges</li>
+        </ul>
+        
+        <h3>Algorithm Challenges</h3>
+        <ol>
+          <li>Bubble sort</li>
+          <li>Selection sort</li>
+          <li>Insertion sort</li>
+          <li>Merge sort</li>
+          <li>Quick sort</li>
+          <li>Binary search</li>
+          <li>Linear search</li>
+          <li>Find k-th smallest</li>
+          <li>Counting sort</li>
+          <li>Heap sort</li>
+          <li>GCD</li>
+          <li>LCM</li>
+          <li>Perfect number</li>
+          <li>Armstrong number</li>
+          <li>Sieve of Eratosthenes</li>
+          <li>Fast exponentiation</li>
+          <li>Fibonacci with DP</li>
+          <li>Base converter</li>
+          <li>Matrix add</li>
+          <li>Matrix multiply</li>
+          <li>Longest non-repeating substring</li>
+          <li>Longest palindromic substring</li>
+          <li>String compression</li>
+          <li>Anagram checker</li>
+          <li>Count words</li>
+          <li>Remove duplicate chars</li>
+          <li>First non-repeating char</li>
+          <li>Naive pattern match</li>
+          <li>Hamming distance</li>
+          <li>Levenshtein distance</li>
+          <li>Stack implementation</li>
+          <li>Queue implementation</li>
+          <li>Linked list</li>
+          <li>Reverse linked list</li>
+          <li>Binary tree</li>
+          <li>DFS</li>
+          <li>BFS</li>
+          <li>Graph adjacency list</li>
+          <li>Topological sort</li>
+          <li>Dijkstra shortest path</li>
+          <li>Sudoku validator</li>
+          <li>Tic-tac-toe checker</li>
+          <li>Maze solver (DFS/BFS)</li>
+          <li>Backtracking permutations</li>
+          <li>0/1 Knapsack</li>
+          <li>Interval merging</li>
+          <li>Buy/sell stock max profit</li>
+          <li>Subarray sum</li>
+          <li>Rotate array</li>
+          <li>Spiral matrix</li>
+        </ol>
+      </div>
+
+      <div id="projects-list" class="section">
+        <h2>20 Intermediate Projects — Index</h2>
+        <p>Build real-world applications that combine multiple concepts. These projects will solidify your understanding and create portfolio pieces.</p>
+        
+        <h3>Project Levels</h3>
+        <ul>
+          <li><strong>Data Management (1-3):</strong> CLI apps, file handling, persistent storage</li>
+          <li><strong>API Integration (4-5):</strong> External data sources, HTTP requests</li>
+          <li><strong>Game Development (6, 13-14):</strong> Game logic, user interaction</li>
+          <li><strong>Automation & Utilities (7-10, 15-18):</strong> Task automation, tool building</li>
+          <li><strong>Problem Solving (11-12):</strong> Algorithm implementation in practical context</li>
+          <li><strong>Creative Projects (19-20):</strong> AI/ML integration, multimedia</li>
+        </ul>
+        
+        <h3>Projects</h3>
+        <ol>
+          <li>To-Do App (CLI)</li>
+          <li>Password Manager (file/DB)</li>
+          <li>Weather App (API)</li>
+          <li>Currency Converter (API)</li>
+          <li>Notes App (file-based)</li>
+          <li>Quiz Game</li>
+          <li>Expense Tracker</li>
+          <li>Web Scraper (BeautifulSoup)</li>
+          <li>Pomodoro Timer</li>
+          <li>Habit Tracker</li>
+          <li>Sudoku Solver</li>
+          <li>Rule-based Chatbot</li>
+          <li>Snake Game (pygame)</li>
+          <li>Pong Game</li>
+          <li>Email Automation Tool</li>
+          <li>Alarm Clock</li>
+          <li>QR Code Generator</li>
+          <li>File Organizer Tool</li>
+          <li>Voice Recorder</li>
+          <li>AI Joke Generator</li>
+        </ol>
+      </div>
+
+      <div id="apps-list" class="section">
+        <h2>10 Real-World Apps — Index</h2>
+        <p>Production-grade applications that combine backend, database, and sometimes frontend. These projects showcase enterprise-level Python development.</p>
+        
+        <h3>Application Types</h3>
+        <ul>
+          <li><strong>Authentication & Security (1):</strong> User management, JWT tokens, password hashing</li>
+          <li><strong>CRUD Applications (2-3, 6-7):</strong> Database operations, REST APIs</li>
+          <li><strong>Advanced APIs (4-5, 8-9):</strong> Payment processing, real-time features</li>
+          <li><strong>Specialized Tools (10):</strong> Unique business logic and optimization</li>
+        </ul>
+        
+        <h3>Applications</h3>
+        <ol>
+          <li>User Auth System (JWT + DB)</li>
+          <li>Full Notes App (CRUD + API + SQLite)</li>
+          <li>Blog API + Admin Panel</li>
+          <li>AI Chat API using FastAPI + Ollama</li>
+          <li>E-Commerce Backend (products, orders, users)</li>
+          <li>Task Management App</li>
+          <li>Inventory System</li>
+          <li>Movie Review API</li>
+          <li>Realtime Chat App (WebSockets)</li>
+          <li>URL Shortener</li>
+        </ol>
+      </div>
+
+      <div id="oop-list" class="section">
+        <h2>Full OOP Course — Topics</h2>
+        <p>Master Object-Oriented Programming principles and patterns. Essential for building large, maintainable applications.</p>
+        
+        <h3>Core OOP Concepts</h3>
+        <pre><code class="language-python"># 1. Classes & Objects - Blueprints and instances
+class Car:
+    wheels = 4  # Class attribute
+    
+    def __init__(self, brand, model):
+        self.brand = brand  # Instance attribute
+        self.model = model
+
+car = Car("Toyota", "Camry")
+
+# 2. Encapsulation - Hide internal details
+class BankAccount:
+    def __init__(self, balance=0):
+        self.__balance = balance  # Private attribute
+    
+    def deposit(self, amount):
+        self.__balance += amount
+    
+    @property
+    def balance(self):
+        return self.__balance
+
+# 3. Inheritance - Code reuse through hierarchy
+class Vehicle:
+    def start(self):
+        print("Starting engine")
+
+class Motorcycle(Vehicle):
+    def wheelie(self):
+        print("Doing a wheelie")
+
+# 4. Polymorphism - Same method, different behavior
+class Dog:
+    def speak(self):
+        return "Woof!"
+
+class Cat:
+    def speak(self):
+        return "Meow!"
+
+def animal_sound(animal):
+    print(animal.speak())
+
+# 5. Magic Methods - Special methods with __
+class Person:
+    def __init__(self, name):
+        self.name = name
+    
+    def __str__(self):
+        return f"Person: {self.name}"
+    
+    def __repr__(self):
+        return f"Person('{self.name}')"
+    
+    def __len__(self):
+        return len(self.name)
+    
+    def __eq__(self, other):
+        return self.name == other.name</code></pre>
+        
+        <h3>Advanced Topics</h3>
+        <ul>
+          <li><strong>Constructors & __init__:</strong> Initialize object state</li>
+          <li><strong>Instance vs class attributes:</strong> Shared vs individual data</li>
+          <li><strong>Encapsulation & property:</strong> Access control and validation</li>
+          <li><strong>Inheritance & super():</strong> Extend parent class functionality</li>
+          <li><strong>Method overriding:</strong> Customize inherited methods</li>
+          <li><strong>Multiple inheritance & mixins:</strong> Combine multiple classes</li>
+          <li><strong>Magic methods & operator overloading:</strong> Custom operators (+, -, etc.)</li>
+          <li><strong>Abstract base classes:</strong> Define interfaces</li>
+          <li><strong>Design patterns:</strong> Singleton, Factory, Observer</li>
+        </ul>
+      </div>
+
+      <div id="tkinter-list" class="section">
+        <h2>Tkinter GUI — Desktop Application Development</h2>
+        <p>Learn to build graphical user interfaces (GUIs) for desktop applications using Python's built-in Tkinter library.</p>
+        
+        <h3>Core Widgets & Layouts</h3>
+        <pre><code class="language-python">import tkinter as tk
+from tkinter import messagebox, filedialog
+
+# Create main window
+root = tk.Tk()
+root.title("My App")
+root.geometry("400x300")
+
+# 1. Basic Widgets
+label = tk.Label(root, text="Enter your name:")
+label.pack(pady=10)
+
+entry = tk.Entry(root)
+entry.pack(pady=5)
+
+button = tk.Button(root, text="Submit", command=lambda: print(entry.get()))
+button.pack(pady=10)
+
+# 2. Frames - Container for grouping widgets
+frame = tk.Frame(root, bg="lightblue")
+frame.pack(fill=tk.BOTH, expand=True)
+
+# 3. Text widget
+text = tk.Text(frame, height=5, width=30)
+text.pack(padx=10, pady=10)
+
+# 4. Canvas - Drawing area
+canvas = tk.Canvas(root, width=200, height=200, bg="white")
+canvas.pack()
+canvas.create_rectangle(50, 50, 150, 150, fill="blue")
+
+# 5. Messagebox
+messagebox.showinfo("Info", "Hello!")
+messagebox.askyesno("Question", "Continue?")
+
+# 6. File dialog
+filename = filedialog.askopenfilename()
+
+root.mainloop()</code></pre>
+        
+        <h3>Mini Projects</h3>
+        <ul>
+          <li><strong>Calculator:</strong> GUI calculator with buttons for operations</li>
+          <li><strong>To-do List:</strong> Add, delete, and mark tasks complete</li>
+          <li><strong>Paint App:</strong> Draw on canvas with color selection</li>
+          <li><strong>Note Keeper:</strong> Create, save, and load text notes</li>
+          <li><strong>Temperature Converter:</strong> Convert between Celsius/Fahrenheit</li>
+          <li><strong>Dictionary App:</strong> Look up word definitions</li>
+        </ul>
+        
+        <h3>Topics</h3>
+        <ul>
+          <li>Window, Frames, Labels - Basic building blocks</li>
+          <li>Buttons & Entry widgets - User input</li>
+          <li>Text widget & Scrollbars - Multi-line content</li>
+          <li>Canvas & drawing - Graphics and shapes</li>
+          <li>Listbox & Treeview - Displaying lists and tables</li>
+          <li>File dialogs & messagebox - System interactions</li>
+          <li>Event binding - Respond to user actions</li>
+          <li>Layouts - pack(), grid(), place()</li>
+        </ul>
+      </div>
+
+      <div id="fastapi-list" class="section">
+        <h2>FastAPI — Modern Web Framework</h2>
+        <p>Build fast, production-ready APIs with automatic documentation. FastAPI is the modern standard for Python web APIs.</p>
+        
+        <h3>Why FastAPI?</h3>
+        <ul>
+          <li><strong>Fast:</strong> One of the fastest Python frameworks</li>
+          <li><strong>Modern:</strong> Built on Starlette and Pydantic</li>
+          <li><strong>Type hints:</strong> Full type checking support</li>
+          <li><strong>Auto docs:</strong> Automatic API documentation (Swagger UI)</li>
+          <li><strong>Async:</strong> Built-in async/await support</li>
+          <li><strong>Easy validation:</strong> Request/response validation</li>
+        </ul>
+        
+        <h3>Basic FastAPI Application</h3>
+        <pre><code class="language-python"># pip install fastapi uvicorn
+from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel
+from typing import List, Optional
+
+app = FastAPI()
+
+# Define data model
+class Item(BaseModel):
+    id: int
+    name: str
+    price: float
+    description: Optional[str] = None
+
+# In-memory storage
+items_db = []
+
+# GET - Retrieve data
+@app.get("/items", response_model=List[Item])
+def get_items():
+    return items_db
+
+@app.get("/items/{item_id}")
+def get_item(item_id: int):
+    for item in items_db:
+        if item.id == item_id:
+            return item
+    raise HTTPException(status_code=404, detail="Item not found")
+
+# POST - Create data
+@app.post("/items", response_model=Item)
+def create_item(item: Item):
+    items_db.append(item)
+    return item
+
+# PUT - Update data
+@app.put("/items/{item_id}")
+def update_item(item_id: int, item: Item):
+    for i, db_item in enumerate(items_db):
+        if db_item.id == item_id:
+            items_db[i] = item
+            return item
+    raise HTTPException(status_code=404, detail="Item not found")
+
+# DELETE - Remove data
+@app.delete("/items/{item_id}")
+def delete_item(item_id: int):
+    for i, item in enumerate(items_db):
+        if item.id == item_id:
+            items_db.pop(i)
+            return {"message": "Item deleted"}
+    raise HTTPException(status_code=404, detail="Item not found")
+
+# Run: uvicorn main:app --reload</code></pre>
+      </div>
+
+      <div id="flask-list" class="section">
+        <h2>Flask — Lightweight Web Framework</h2>
+        <p>Build web applications with Flask, the minimalist Python web framework. Perfect for learning and rapid development.</p>
+        
+        <h3>Flask Basics</h3>
+        <pre><code class="language-python"># pip install flask
+from flask import Flask, render_template, request, redirect, session
+
+app = Flask(__name__)
+app.secret_key = "your-secret-key"
+
+# Basic route
+@app.route("/")
+def home():
+    return "Hello, Flask!"
+
+# Route with parameters
+@app.route("/user/<name>")
+def user(name):
+    return f"Hello, {name}!"
+
+# GET and POST
+@app.route("/submit", methods=["GET", "POST"])
+def submit():
+    if request.method == "POST":
+        data = request.form.get("data")
+        return f"Received: {data}"
+    return "Send data via POST"
+
+# JSON API
+@app.route("/api/data", methods=["GET"])
+def get_data():
+    return {"status": "success", "data": [1, 2, 3]}
+
+# Redirect
+@app.route("/old")
+def old():
+    return redirect("/")
+
+# Session
+@app.route("/login", methods=["POST"])
+def login():
+    session["user"] = request.form.get("username")
+    return redirect("/dashboard")
+
+@app.route("/dashboard")
+def dashboard():
+    user = session.get("user", "Guest")
+    return f"Welcome, {user}!"
+
+if __name__ == "__main__":
+    app.run(debug=True)</code></pre>
+        
+        <h3>Key Features</h3>
+        <ul>
+          <li><strong>Routes & templates:</strong> URL routing and HTML templates with Jinja2</li>
+          <li><strong>Forms & WTForms:</strong> Form validation and CSRF protection</li>
+          <li><strong>Sessions:</strong> User session management</li>
+          <li><strong>SQLAlchemy integration:</strong> Database ORM</li>
+          <li><strong>Blueprints:</strong> Organize code into modules</li>
+          <li><strong>Middleware:</strong> Process requests/responses</li>
+          <li><strong>Error handling:</strong> Custom error pages</li>
+        </ul>
+      </div>
+
+      <div id="automation-list" class="section">
+        <h2>Automation Scripts — Boost Your Productivity</h2>
+        <p>Learn to automate repetitive tasks. These scripts will save you hours of manual work across various domains.</p>
+        
+        <h3>Automation Categories</h3>
+        <ul>
+          <li><strong>File Operations (1-3):</strong> Rename, organize, process files</li>
+          <li><strong>Web Operations (2, 4, 7):</strong> Download, scrape, auto-fill</li>
+          <li><strong>Backup & Maintenance (5-6):</strong> Automated backups and organization</li>
+          <li><strong>User Interaction (8, 10):</strong> Simulate keyboard/mouse, data entry</li>
+          <li><strong>Document Processing (9-10):</strong> Merge, convert, manipulate documents</li>
+        </ul>
+        
+        <h3>Popular Automation Examples</h3>
+        <pre><code class="language-python"># 1. Rename files automatically
+import os
+
+def rename_files(folder, old_ext, new_ext):
+    for filename in os.listdir(folder):
+        if filename.endswith(old_ext):
+            old_path = os.path.join(folder, filename)
+            new_filename = filename.replace(old_ext, new_ext)
+            new_path = os.path.join(folder, new_filename)
+            os.rename(old_path, new_path)
+            print(f"Renamed: {filename} -> {new_filename}")
+
+# 2. Download images from URLs
+import requests
+from pathlib import Path
+
+def download_images(urls, folder="images"):
+    Path(folder).mkdir(exist_ok=True)
+    for i, url in enumerate(urls):
+        response = requests.get(url)
+        with open(f"{folder}/image_{i}.jpg", "wb") as f:
+            f.write(response.content)
+        print(f"Downloaded image {i+1}/{len(urls)}")
+
+# 3. Web scraper
+from bs4 import BeautifulSoup
+
+def scrape_headlines(url):
+    response = requests.get(url)
+    soup = BeautifulSoup(response.text, "html.parser")
+    headlines = soup.find_all("h2")
+    return [h.text for h in headlines]
+
+# 4. Auto-email sender
+import smtplib
+from email.mime.text import MIMEText
+
+def send_email(subject, body, recipient):
+    sender = "your_email@gmail.com"
+    password = "your_app_password"
+    
+    message = MIMEText(body)
+    message["Subject"] = subject
+    message["From"] = sender
+    message["To"] = recipient
+    
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
+        server.login(sender, password)
+        server.sendmail(sender, recipient, message.as_string())
+    print("Email sent!")
+
+# 5. Auto-backup
+import shutil
+import datetime
+
+def backup_folder(source, backup_dir):
+    timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
+    backup_path = f"{backup_dir}/backup_{timestamp}"
+    shutil.copytree(source, backup_path)
+    print(f"Backup created: {backup_path}")</code></pre>
+        
+        <h3>Automation Scripts Index</h3>
+        <ol>
+          <li>Rename files automatically</li>
+          <li>Download images from URLs</li>
+          <li>Web scraper (BeautifulSoup)</li>
+          <li>Auto-email sender</li>
+          <li>Auto-backup</li>
+          <li>Auto-create folders by file types</li>
+          <li>Auto-fill forms (Selenium)</li>
+          <li>Auto-typing bot (pyautogui)</li>
+          <li>PDF merger</li>
+          <li>Excel automation (openpyxl)</li>
+        </ol>
+      </div>
+
+      <!-- PRE-CODE SECTION: representative runnable code for many items -->
+      <div id="pre-code" class="section">
+        <h2>Pre-coded Examples (copy & run)</h2>
+        <p class="muted">Below are practical, ready-to-run examples covering beginners, algorithms, projects, OOP, FastAPI, Tkinter, and automation.</p>
+
+        <h3>1) Beginner: Swap two variables</h3>
+        <pre><code class="language-python"># swap.py
+a = 5
+b = 10
+a, b = b, a
+print("a =", a, "b =", b)</code></pre>
+
+        <h3>2) Beginner: Celsius to Fahrenheit</h3>
+        <pre><code class="language-python">c = float(input("Celsius: "))
+f = c * 9/5 + 32
+print(f"{c}°C = {f:.2f}°F")</code></pre>
+
+        <h3>3) Beginner: Simple file reader/writer</h3>
+        <pre><code class="language-python"># file_ops.py
+with open("example.txt", "w", encoding="utf-8") as f:
+    f.write("Hello from Python\n")
+
+with open("example.txt", "r", encoding="utf-8") as f:
+    print(f.read())</code></pre>
+
+        <h3>4) Algorithm: Bubble Sort</h3>
+        <pre><code class="language-python">def bubble_sort(arr):
+    n = len(arr)
+    for i in range(n):
+        for j in range(0, n - i - 1):
+            if arr[j] > arr[j + 1]:
+                arr[j], arr[j + 1] = arr[j + 1], arr[j]
+    return arr
+
+print(bubble_sort([5,3,8,1,2]))</code></pre>
+
+        <h3>5) Algorithm: Binary Search</h3>
+        <pre><code class="language-python">def binary_search(arr, target):
+    lo, hi = 0, len(arr)-1
+    while lo <= hi:
+        mid = (lo + hi) // 2
+        if arr[mid] == target:
+            return mid
+        elif arr[mid] < target:
+            lo = mid + 1
+        else:
+            hi = mid - 1
+    return -1
+
+print(binary_search([1,2,3,4,5,6], 4))</code></pre>
+
+        <h3>6) Project: Simple TODO CLI (file-based)</h3>
+        <pre><code class="language-python"># todo_cli.py
+import json, os
+
+FILE = "todos.json"
+
+def load():
+    if not os.path.exists(FILE):
+        return []
+    with open(FILE, "r") as f:
+        return json.load(f)
+
+def save(todos):
+    with open(FILE, "w") as f:
+        json.dump(todos, f, indent=2)
+
+def main():
+    todos = load()
+    while True:
+        cmd = input("Add/Show/Done/Quit: ").strip().lower()
+        if cmd == "add":
+            todos.append(input("Task: "))
+            save(todos)
+        elif cmd == "show":
+            for i, t in enumerate(todos, 1):
+                print(i, t)
+        elif cmd == "done":
+            i = int(input("Done index: ")) - 1
+            if 0 <= i < len(todos):
+                todos.pop(i)
+                save(todos)
+        elif cmd in ("q","quit"):
+            break
+
+if __name__ == "__main__":
+    main()</code></pre>
+
+        <h3>7) Project: Weather App (requests)</h3>
+        <pre><code class="language-python"># weather.py (requires requests)
+import requests
+
+API = "https://api.open-meteo.com/v1/forecast"
+params = {"latitude":14.5995,"longitude":120.9842,"hourly":"temperature_2m"}
+r = requests.get(API, params=params)
+data = r.json()
+print("Sample hourly temps:", data.get("hourly", {}).get("temperature_2m", [])[:5])</code></pre>
+
+        <h3>8) OOP: Class + Inheritance + Magic method</h3>
+        <pre><code class="language-python">class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+    def __str__(self):
+        return f"{self.name} ({self.age})"
+
+class Student(Person):
+    def __init__(self, name, age, student_id):
+        super().__init__(name, age)
+        self.student_id = student_id
+
+s = Student("Jeson", 16, "S123")
+print(s)</code></pre>
+
+        <h3>9) Tkinter: Simple Calculator UI</h3>
+        <pre><code class="language-python"># simple_calc_tk.py
+import tkinter as tk
+from functools import partial
+
+def calculate(op, entry_a, entry_b, result_label):
+    try:
+        a = float(entry_a.get())
+        b = float(entry_b.get())
+    except ValueError:
+        result_label.config(text="Invalid input")
+        return
+    if op == "+":
+        res = a + b
+    elif op == "-":
+        res = a - b
+    elif op == "*":
+        res = a * b
+    elif op == "/":
+        res = a / b if b != 0 else "Inf"
+    result_label.config(text=str(res))
+
+root = tk.Tk()
+root.title("Calculator")
+a = tk.Entry(root); a.grid(row=0,column=1)
+b = tk.Entry(root); b.grid(row=1,column=1)
+tk.Label(root, text="A").grid(row=0,column=0)
+tk.Label(root, text="B").grid(row=1,column=0)
+res_label = tk.Label(root, text="Result"); res_label.grid(row=2,column=0,columnspan=2)
+tk.Button(root, text="+", command=partial(calculate, "+", a, b, res_label)).grid(row=3,column=0)
+tk.Button(root, text="-", command=partial(calculate, "-", a, b, res_label)).grid(row=3,column=1)
+tk.Button(root, text="*", command=partial(calculate, "*", a, b, res_label)).grid(row=4,column=0)
+tk.Button(root, text="/", command=partial(calculate, "/", a, b, res_label)).grid(row=4,column=1)
+root.mainloop()</code></pre>
+
+        <h3>10) FastAPI: Minimal API (notes)</h3>
+        <pre><code class="language-python"># fastapi_main.py
+# run with: uvicorn fastapi_main:app --reload
+from fastapi import FastAPI
+from pydantic import BaseModel
+
+app = FastAPI()
+
+class Note(BaseModel):
+    id: int
+    text: str
+
+notes = []
+
+@app.post("/notes")
+def create_note(note: Note):
+    notes.append(note)
+    return {"status":"ok", "note": note}
+
+@app.get("/notes")
+def list_notes():
+    return notes</code></pre>
+
+        <h3>11) Flask minimal app</h3>
+        <pre><code class="language-python"># app.py
+from flask import Flask, render_template_string, request, redirect
+
+app = Flask(__name__)
+
+DATA = []
+
+@app.route("/", methods=["GET","POST"])
+def index():
+    if request.method == "POST":
+        DATA.append(request.form.get("text"))
+        return redirect("/")
+    html = """
+    &lt;form method='post'&gt;
+        &lt;input name='text'/&gt;
+        &lt;button&gt;Send&lt;/button&gt;
+    &lt;/form&gt;
+    &lt;ul&gt;
+        {% for d in data %}
+        &lt;li&gt;{{d}}&lt;/li&gt;
+        {% endfor %}
+    &lt;/ul&gt;
+    """
+    return render_template_string(html, data=DATA)
+
+if __name__ == "__main__":
+    app.run(debug=True)</code></pre>
+
+        <h3>12) Automation: Rename files by extension</h3>
+        <pre><code class="language-python"># rename_by_type.py
+import os
+
+def organize(folder):
+    for fn in os.listdir(folder):
+        path = os.path.join(folder, fn)
+        if os.path.isfile(path):
+            ext = fn.split(".")[-1]
+            folder_name = os.path.join(folder, ext)
+            os.makedirs(folder_name, exist_ok=True)
+            os.rename(path, os.path.join(folder_name, fn))
+
+if __name__ == "__main__":
+    organize(".")  # organizes current directory</code></pre>
+
+        <h3>13) Web Scraper: BeautifulSoup starter</h3>
+        <pre><code class="language-python"># scraper.py (pip install requests beautifulsoup4)
+import requests
+from bs4 import BeautifulSoup
+
+r = requests.get("https://example.com")
+soup = BeautifulSoup(r.text, "html.parser")
+print(soup.title.string)</code></pre>
+
+        <h3>14) Algorithms: Sieve of Eratosthenes</h3>
+        <pre><code class="language-python">def sieve(n):
+    is_prime = [True]*(n+1)
+    is_prime[0:2] = [False, False]
+    p = 2
+    while p*p <= n:
+        if is_prime[p]:
+            for i in range(p*p, n+1, p):
+                is_prime[i] = False
+        p += 1
+    return [i for i, v in enumerate(is_prime) if v]
+
+print(sieve(50))</code></pre>
+
+        <h3>15) Data: CSV read/write (pandas)</h3>
+        <pre><code class="language-python"># requires pandas: pip install pandas
+import pandas as pd
+df = pd.DataFrame({"name":["Alice","Bob"], "age":[30,25]})
+df.to_csv("people.csv", index=False)
+print(pd.read_csv("people.csv"))</code></pre>
+
+        <h3>16) Socket: Simple TCP echo server</h3>
+        <pre><code class="language-python"># echo_server.py
+import socket
+s = socket.socket()
+s.bind(("0.0.0.0", 9000))
+s.listen(1)
+print("Listening on 9000")
+conn, addr = s.accept()
+print("Connected", addr)
+data = conn.recv(1024)
+conn.sendall(data)
+conn.close()</code></pre>
+
+        <h3>17) ML Helper: Save & load model with joblib</h3>
+        <pre><code class="language-python"># save_model.py
+from sklearn.linear_model import LogisticRegression
+import joblib
+model = LogisticRegression()
+# assume model fitted...
+joblib.dump(model, "model.joblib")
+model = joblib.load("model.joblib")</code></pre>
+
+        <h3>18) Quick CLI: Argparse example</h3>
+        <pre><code class="language-python"># cli.py
+import argparse
+parser = argparse.ArgumentParser()
+parser.add_argument("--name", default="guest")
+args = parser.parse_args()
+print("Hello", args.name)</code></pre>
+
+        <h3>19) JSON: Read & Pretty Print</h3>
+        <pre><code class="language-python">import json
+data = {"a":1,"b":[1,2,3]}
+print(json.dumps(data, indent=2))</code></pre>
+
+        <h3>20) Helper: Retry decorator</h3>
+        <pre><code class="language-python">import time
+def retry(times=3, delay=1):
+    def deco(fn):
+        def wrapper(*args, **kwargs):
+            for i in range(times):
+                try:
+                    return fn(*args, **kwargs)
+                except Exception as e:
+                    if i == times-1: raise
+                    time.sleep(delay)
+        return wrapper
+    return deco</code></pre>
+
+        <p class="muted">— End of Pre-coded Examples —</p>
+      </div>
+
+      <!-- END: Expanded content -->
+
+      <footer class="section">
+        <h2>Your Python Learning Journey</h2>
+        
+        <h3>How to Use This Course</h3>
+        <ol>
+          <li><strong>Start with basics:</strong> Python Basics → Data Types → Control Flow</li>
+          <li><strong>Learn functions:</strong> Functions & Modules section</li>
+          <li><strong>Master OOP:</strong> Complete Classes and Inheritance topics</li>
+          <li><strong>Practice exercises:</strong> 100 Beginner Exercises with pre-coded examples</li>
+          <li><strong>Solve algorithms:</strong> 50 Algorithm Challenges to strengthen problem-solving</li>
+          <li><strong>Build projects:</strong> 20 Intermediate Projects → 10 Real-World Apps</li>
+          <li><strong>Specialize:</strong> Choose your path: Web (Flask/FastAPI), Desktop (Tkinter), or Automation</li>
+        </ol>
+        
+        <h3>Learning Path by Goal</h3>
+        <ul>
+          <li><strong>Web Developer:</strong> Basics → API Basics → FastAPI/Flask → Real Apps</li>
+          <li><strong>Data Scientist:</strong> Basics → Data Types → Algorithms → APIs & Libraries</li>
+          <li><strong>Desktop App Developer:</strong> Basics → OOP → Tkinter GUI → Real Apps</li>
+          <li><strong>Automation Engineer:</strong> Basics → Functions → Automation Scripts</li>
+          <li><strong>Competitive Programmer:</strong> Basics → Algorithms (all 50) → Intermediate Projects</li>
+        </ul>
+        
+        <h3>Recommended Resources</h3>
+        <ul>
+          <li><strong>Practice:</strong> LeetCode, HackerRank, Codewars</li>
+          <li><strong>Documentation:</strong> python.org, docs.python.org</li>
+          <li><strong>AI Assistance:</strong> ChatGPT, GitHub Copilot for code generation</li>
+          <li><strong>Community:</strong> Stack Overflow, Reddit r/learnprogramming</li>
+          <li><strong>Tools:</strong> PyCharm, VS Code with Python extension</li>
+        </ul>
+        
+        <h3>Next Steps</h3>
+        <ul>
+          <li>✅ Work through the exercises systematically</li>
+          <li>✅ Run all pre-coded examples in your terminal</li>
+          <li>✅ Modify examples to understand how they work</li>
+          <li>✅ Build one project from each category</li>
+          <li>✅ Share your projects on GitHub</li>
+          <li>✅ Help others in the community</li>
+        </ul>
+        
+        <h3>Tips for Success</h3>
+        <ul>
+          <li><strong>Code daily:</strong> Even 30 minutes per day compounds quickly</li>
+          <li><strong>Type the code:</strong> Don't just copy-paste; typing reinforces learning</li>
+          <li><strong>Debug intentionally:</strong> Add errors and fix them to understand better</li>
+          <li><strong>Read others' code:</strong> GitHub is full of great examples</li>
+          <li><strong>Build projects:</strong> Theory matters, but projects build real skills</li>
+          <li><strong>Explain out loud:</strong> Teaching others (or yourself) solidifies knowledge</li>
+        </ul>
+      </footer>
+
+    </main>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
+
+<script>
+const topics = document.querySelectorAll(".topic");
+const subtopics = document.querySelectorAll(".subtopics");
+
+topics.forEach((topic, i) => {
+  topic.addEventListener("click", () => {
+    const panel = subtopics[i];
+    panel.style.display = panel.style.display === "block" ? "none" : "block";
+  });
+});
+
+const sections = document.querySelectorAll(".section");
+
+document.querySelectorAll(".subtopics div").forEach(item => {
+  item.addEventListener("click", () => {
+    const id = item.getAttribute("data-section");
+    sections.forEach(sec => sec.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+    // Scroll to the section leaving space for the fixed double header
+    const white = document.getElementById('top-header-white');
+    const dark = document.getElementById('top-header-dark');
+    const offset = (white ? white.offsetHeight : 0) + (dark ? dark.offsetHeight : 0) + 12;
+    const topPos = Math.max(0, document.getElementById(id).getBoundingClientRect().top + window.pageYOffset - offset);
+    window.scrollTo({ top: topPos, behavior: "smooth" });
+  });
+});
+
+lucide.createIcons();
+
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("input", () => {
+  const filter = searchInput.value.toLowerCase();
+
+  const allTopics = document.querySelectorAll(".topic");
+
+  allTopics.forEach((topic) => {
+    const text = topic.textContent.toLowerCase();
+    const sub = topic.nextElementSibling;
+
+    const isMatch = text.includes(filter);
+
+    topic.style.display = isMatch ? "block" : "none";
+    if (sub && sub.classList.contains("subtopics")) {
+      sub.style.display = isMatch ? "block" : "none";
+    }
+  });
+});
+
+// Mobile menu toggle
+const menuBtn = document.querySelector(".mobile-menu-toggle");
+const sidebar = document.getElementById("sidebar");
+
+if (menuBtn) {
+  menuBtn.addEventListener("click", () => {
+    sidebar.classList.toggle("mobile-open");
+  });
+}
+
+// Close mobile menu when clicking on a topic or subtopic item
+document.querySelectorAll(".topic").forEach(topic => {
+  topic.addEventListener("click", () => {
+    // Don't close menu immediately, let the subtopics expand
+    // Menu will close when user clicks a subtopic item instead
+  });
+});
+
+document.querySelectorAll(".subtopics div").forEach(item => {
+  item.addEventListener("click", () => {
+    // Close mobile menu after selecting an item
+    if (sidebar.classList.contains("mobile-open")) {
+      sidebar.classList.remove("mobile-open");
+    }
+  });
+});
+
+// Close menu when clicking outside (on content area)
+document.getElementById("content").addEventListener("click", () => {
+  if (sidebar.classList.contains("mobile-open")) {
+    sidebar.classList.remove("mobile-open");
+  }
+});
+
+// Optional: Close menu on window resize back to desktop
+window.addEventListener("resize", () => {
+  if (window.innerWidth > 600 && sidebar.classList.contains("mobile-open")) {
+    sidebar.classList.remove("mobile-open");
+  }
+});
+</script>
+
+</body>
+</html>
